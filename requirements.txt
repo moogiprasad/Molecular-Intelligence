@@ -1,0 +1,7 @@
+# Inferred from recovered application imports; not a verified lockfile.
+streamlit
+joblib
+numpy
+pandas
+scikit-learn
+rdkit
